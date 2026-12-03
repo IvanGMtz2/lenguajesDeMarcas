@@ -1,0 +1,20 @@
+nav {
+    position: sticky;
+    top: 0;                    /* sin esto, sticky no hace nada */
+    background-color: #333;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+section {
+    margin: 20px;
+}
+
+section {
+    scroll-margin-top: 60px;   /* aprox. la altura de tu barra; */
+}

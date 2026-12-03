@@ -1,0 +1,21 @@
+.galeria img {
+    width: 100%;
+    height: auto;        /* mantiene la proporción */
+    margin-bottom: 10px;
+}
+
+@media (max-width: 600px) {
+    /* reglas que solo se aplican si la ventana mide 600px o menos */
+    .galeria img {
+        width: calc(50% - 10px);
+    }
+}
+
+
+/*
+
+    La media query permite cambiar el tamaño de las imágenes según el ancho de la ventana. 
+    En este caso, si la ventana mide 600px o menos, las imágenes se ajustan a un ancho del 50% 
+    menos 10px de margen.
+
+*/

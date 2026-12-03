@@ -1,0 +1,32 @@
+nav ul {
+    list-style: none;   /* quita los puntos */
+    margin: 0;
+    padding: 0;         /* quita la sangría de la lista */
+}
+
+/* Técnica: flex en la lista (los <li> se colocan en fila) */
+nav ul {
+    display: flex;
+}
+
+nav {
+    background-color: #333;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;   /* quita el subrayado */
+    display: block;          /* clave: así el padding vertical SÍ hace crecer el enlace */
+    padding: 15px 20px;
+}
+
+nav a:hover {
+    background-color: #555;/
+}
+
+/*
+
+    Al colocar display: flex; en el <ul> los <li> se colocan en fila,
+    y al colocar display: block; en el <a> el padding vertical SÍ hace crecer el enlace.
+
+*/

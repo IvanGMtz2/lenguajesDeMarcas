@@ -1,0 +1,26 @@
+.contenedor{
+    border: 2px solid black;
+    overflow: hidden;   /* o overflow: auto */
+}
+
+.columna{
+    float:left;
+    /* Restar la separación con calc() (10px por columna = 20px en total) */
+    width: calc(50% - 10px);
+}
+
+.columna-izquierda{
+    background-color: lightgray;
+    margin-right: 20px;
+}
+
+/*
+
+    Al agregar el margen, la columna dos(columna derecha) baja ya que el ancho es mas que lo posible
+    porque se tiene que eran 50% cada uno o sea un 100% + 20px, para evitar esto se puede usar calc() 
+    para restar el margen de la columna izquierda al ancho de la columna derecha.
+
+    En el caso de borde del contenedor no envuelve las columnas, utilizo la propiedad 
+    overflow: hidden; para que el borde del contenedor envuelva a las columnas.
+
+*/

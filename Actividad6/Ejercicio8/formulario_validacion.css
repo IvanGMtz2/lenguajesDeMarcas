@@ -1,0 +1,15 @@
+input:invalid {
+    border: 2px solid red;
+}
+
+input:valid {
+    border: 2px solid green;
+}
+
+/*
+
+    Este código aplica estilos a los elementos input según su validez.
+    Los campos inválidos tendrán un borde rojo.
+    Los campos válidos tendrán un borde verde.
+
+*/

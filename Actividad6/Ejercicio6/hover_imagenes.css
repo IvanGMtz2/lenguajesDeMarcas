@@ -1,0 +1,16 @@
+.marco img {
+    width: 250px;
+    height: auto;
+    display: block;   /* quita el hueco inferior de las imágenes inline */
+    transition: opacity 0.3s, transform 0.3s;
+}
+
+.marco img:hover {
+    opacity: 0.7;
+    transform: scale(1.1);   /* 110% del tamaño */
+}
+
+.marco {
+    overflow: hidden;
+    width: 250px;      /* el marco mide lo mismo que la imagen */
+}

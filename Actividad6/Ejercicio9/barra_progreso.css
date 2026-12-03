@@ -1,0 +1,32 @@
+.barra {
+    width: 400px;
+    height: 20px;
+    background-color: lightgray;
+    border-radius: 10px;
+    margin-bottom: 15px;   /* separa las 3 barras */
+}
+
+.progreso {
+    height: 100%;              /* toda la altura del contenedor */
+    background-color: green;
+}
+
+.progreso-50 {
+    width: 50%;
+}
+
+.progreso-25 {
+    width: 25%;
+}
+.progreso-75 {
+    width: 75%;
+}
+
+/*
+
+    El 50% de la barra de progreso se logra con la clase "progreso-50",  teniendo un 
+    elemento con la clase "progreso" dentro de un contenedor con la clase "barra", ademas 
+    agregando la clase "progreso-50" al elemento con la clase "progreso", se logra que la barra 
+    de progreso se llene hasta la mitad.
+
+*/

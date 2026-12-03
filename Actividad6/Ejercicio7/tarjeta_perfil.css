@@ -1,0 +1,24 @@
+.tarjeta {
+    width: 300px;
+    margin: 40px auto;   /* auto a izquierda y derecha = centrado horizontal */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    /*           x  y  difuminado  color */
+    text-align: center;
+
+}
+
+.tarjeta img {
+    width: 120px;
+    height: auto;
+    border-radius: 50%;   /* opcional: foto redonda (mejor si la imagen es cuadrada) */
+}
+
+/*
+
+    El text align es para centrar el contenido de la tarjeta el nombre y la descripcion,
+    tambien centra la imagen debido a que la imagen es un elemento en linea, 
+    por lo que se centra con el text align center.
+
+*/

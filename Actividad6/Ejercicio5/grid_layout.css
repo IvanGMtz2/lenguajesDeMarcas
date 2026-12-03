@@ -1,0 +1,22 @@
+.rejilla {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);  /* = 1fr 1fr 1fr */
+    gap: 10px;
+}
+
+.celda:nth-child(1) { background-color: tomato; }
+.celda:nth-child(2) { background-color: gold; }
+.celda:nth-child(3) { background-color: lightgreen; }
+.celda:nth-child(4) { background-color: lightblue; }
+.celda:nth-child(5) { background-color: pink; }
+.celda:nth-child(6) { background-color: plum; }
+
+
+/*
+
+    Como al 6 elementos en total dentro de la clase rejilla, la disposicion de espacios
+    la definimos de manera que ocupen 3 columnas y ocupe una fraccion(fr) cada una, 
+    al estar definidas 3 columnas se distribuyen las celdas de manera equitativa
+    por eso quedan 2 filas.
+
+*/
