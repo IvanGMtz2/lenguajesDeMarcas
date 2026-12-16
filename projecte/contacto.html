@@ -7,9 +7,8 @@
 </head>
 <body>
           
-    </header>
-        <header>
-        <h1>Mi pagina</h1>
+    <header>
+        <h1>Contacto</h1>
         <nav>
             <ul>
                   <li><a href="./index.html">Inicio</a></li>
@@ -20,14 +19,24 @@
     </header>
 
     <main>
-        <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-            Laudantium unde magni totam, sint ipsa aut possimus soluta.
-        </p>
-        <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-            Nam at iure in, aut porro placeat. Eaque hic harum.
-        </p>
+        <form action="#" class="formulario">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" required>
+            <br>
+            <label for="correu">Correu electrònic</label>
+            <input type="email" id="correu" name="correu" required>
+            <br>
+            <label for="desti">Destí</label>
+            <select id="desti" name="desti" required>
+                <option value="">Tria un destí</option>
+                <option value="roma">Roma</option>
+            </select>
+            <br>
+            <label for="missatge">Missatge</label>
+            <textarea id="missatge" name="missatge" minlength="20" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
     </main>
 
     <footer>

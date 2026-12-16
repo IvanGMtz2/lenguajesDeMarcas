@@ -1,0 +1,38 @@
+/* border-box: el padding y el borde quedan dentro del width */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1f2933;
+    background-color: #f7f5f0;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;   /* centra el contenido */
+    padding: 20px;
+}
+
+img {
+    max-width: 100%;  /* la imagen nunca sobresale */
+    height: auto;
+}
+
+.cabecera img{
+    width: 80px;
+    height: 80;
+}
+
+.cabecera {
+    background-color: #f7f5f0;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+}
